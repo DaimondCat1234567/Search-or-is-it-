@@ -1,0 +1,24 @@
+<!-- shaman2016scratch -->
+<html><head>Какая-то страница</head><body><button onclick="start()">Запуск</button></body>
+<script>
+let { body, head } = document
+const pages = {
+  "main": {
+    "name": "главная",
+    "content": "<p>Какой-то контент</p>"
+  }
+}
+let page = "main"
+async function start() {
+  body.innerHTML = `
+    <h1>Какой-то очень интересный сайт</h1>
+    <label for="search">ПОИСК</label><input id="search" name="search"><img height="25" width="25" src="https://img.freepik.com/premium-vector/vector-search-sign-magnifying-glass-symbol_921039-13162.jpg?semt=ais_hybrid" onclick="search()">
+    <p>Страница ${pages[page].name}</p>
+    ${pages[page].content}
+  `
+}
+async function search() {
+  ...
+}
+</script>
+</html>
